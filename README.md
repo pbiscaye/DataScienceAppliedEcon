@@ -4,6 +4,21 @@ This page provides access to teaching materials for my **Data Science for Applie
 
 The course introduces data science tools and approaches useful for applied economic research, with a particular focus on practical applications in **Python**. It was developed for the UCA Masters 2 *Science des données pour le développement* course and draws many of its examples and applications from development economics.
 
+### Topics covered include: 
+1. Introduction to data science
+2. Python/Jupyter setup and basics
+3. Research reproducibility
+4. Tabular data wrangling and working with survey data
+5. Exploratory data analysis
+6. AI-assisted research
+7. Accessing and working with data from the web: APIs and scraping
+8. Spatial data and analysis
+9. Remote sensing applications and Google Earth Engine
+10. Machine learning (supervised and unsupervised)
+11. Introduction to text analysis and natural language processing (before 2027)
+
+Course repositories include lecture materials, setup instructions, example code and notebooks, exercises, and supporting files.
+
 ## Current course
 
 ### [2027 course materials](https://github.com/pbiscaye/DataScienceAppliedEcon2027)
@@ -15,18 +30,6 @@ The 2027 version of the course is ongoing. Materials will be released as they be
 ### [2026 course materials](https://github.com/pbiscaye/IntroDataScienceEcon2026)
 
 The 2026 version is currently the most recent complete version of the course.
-
-Topics covered include:
-
-1. Introduction to data science and Python/Jupyter setup and basics
-2. Research reproducibility and Python tabular data wrangling
-3. Generative AI; Python data exploration and visualization
-4. Accessing and working with different data sources: web APIs, web scraping, and Google Earth Engine
-5. Introduction to spatial data and remote sensing
-6. Introduction to machine learning, with a focus on supervised learning
-7. Introduction to text analysis and natural language processing
-
-The course repository includes lecture materials, example code and notebooks, exercises, setup instructions, and supporting files.
 
 ## Previous versions
 
