@@ -4,6 +4,12 @@ This page provides access to teaching materials for my **Data Science for Applie
 
 The course introduces data science tools and approaches useful for applied economic research, with a particular focus on practical applications in **Python**. It was developed for the UCA Masters 2 *Science des données pour le développement* course and draws many of its examples and applications from development economics.
 
+## Current course
+
+### [2027 course materials](https://github.com/pbiscaye/DataScienceAppliedEcon2027)
+
+The 2027 version of the course is ongoing. Materials will be released as they become available.
+
 ## Latest complete course materials
 
 ### [2026 course materials](https://github.com/pbiscaye/IntroDataScienceEcon2026)
